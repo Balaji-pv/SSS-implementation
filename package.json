@@ -1,0 +1,28 @@
+{
+  "name": "shamir-secret-sharing",
+  "version": "1.0.0",
+  "description": "Implementation of Shamir's Secret Sharing algorithm.",
+  "main": "src/shamir.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "big-integer": "^1.6.51",
+    "ts-node": "^10.9.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^27.0.2",
+    "jest": "^27.0.6",
+    "ts-jest": "^27.0.3",
+    "typescript": "^4.9.5"
+  },
+  "keywords": [
+    "shamir",
+    "secret",
+    "sharing",
+    "encryption"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
